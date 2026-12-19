@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+!.env.example
+.devin/
+v2/review/
+Recording *.mp4
+look at this minute frame wise milliseconds .mp4
+*.log

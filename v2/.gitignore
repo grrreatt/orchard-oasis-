@@ -1,0 +1,4 @@
+.env.local
+.10k/node_modules
+.10k/spend.jsonl
+photos/
