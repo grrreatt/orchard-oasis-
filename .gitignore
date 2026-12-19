@@ -5,6 +5,10 @@ dist/
 .env.*
 !.env.example
 .devin/
+site/
+v2/
+attractions/
+web assets or oa/
 v2/review/
 Recording *.mp4
 look at this minute frame wise milliseconds .mp4
